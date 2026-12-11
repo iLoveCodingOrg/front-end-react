@@ -19,7 +19,7 @@ export const LAST_MONTH_VIEWS = 7613
 export const COURSE_ORDER = ['perfect-path', 'htmlcss2', 'js2', 'git']
 
 // Pages that are funnel/legal pages and should not show the "start learning" call-to-action
-export const PAGES_WITHOUT_CTA = ['confirm', 'welcome', 'thank', 'verify', 'affiliate', 'terms', 'privacy', 'invite', 'email-me']
+export const PAGES_WITHOUT_CTA = ['confirm', 'welcome', 'thank', 'verify', 'invite', 'email-me']
 
 export const NAV_LINKS = [
   { label: 'Curriculum', href: '/curriculum' },
